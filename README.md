@@ -18,3 +18,15 @@ I’m looking for people who enjoy this kind of work and would like to help with
 A friend introduced me to GitHub, and my wife suggested Pinterest and told me to share my story. So here I am. If this sounds like your sort of project, I’d love to hear what you enjoy making.
 
 Cheers, Elliott | Unionizer Developments
+
+## Current art briefs
+
+**Aircraft artists:** We need original or properly licensed, game-ready exterior meshes, clear canopy glass, convincing paint and surface materials, and clean UVs. Keep the body efficient for Android and Windows; separate visible moving surfaces where appropriate. A small aircraft study or texture sample is a great starting point.
+
+**Environment artists:** We need compact, original map environments with believable terrain, ground textures, vegetation and lighting. Please start with a small scene or material sample that can run in Unity on mobile and PC.
+
+**Graphics specialists:** We welcome help with visual rendering, materials and cosmetic effects, not gameplay, networking or access to the private game source. We can share a limited visual brief for an agreed task.
+
+To get in touch, open an issue in this community repository with your area of interest and a portfolio link, or reply to the Unity Discussions recruitment post. Please do not upload game source, credentials or third-party game assets. We’ll agree scope, credit and usage rights in writing before work starts.
+
+Unity Discussions: https://discussions.unity.com/t/aces-league-looking-for-volunteer-3d-artists-and-graphics-specialists/1745239
